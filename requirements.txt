@@ -1,0 +1,6 @@
+python-docx
+PyMuPDF
+langchain
+sentence-transformers
+faiss-cpu
+openai
